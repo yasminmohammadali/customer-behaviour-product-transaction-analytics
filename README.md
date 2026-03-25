@@ -84,7 +84,7 @@ Built with a focus on <b>interactive and intuitive visualization</b>, this proje
 <h2>📁 Project Structure</h2>
 
 <pre>
-📦 customer-analytics-dashboard-suite
+📦 customer-behaviour-product-transaction-analytics-dashboard
  ┣ 📂 dashboards
  ┃ ┣ 📊 customer_behaviour_dashboard.pbix
  ┃ ┣ 📊 customer_information_dashboard.pbix
@@ -95,20 +95,24 @@ Built with a focus on <b>interactive and intuitive visualization</b>, this proje
  ┃ ┗ 📄 dataset files
  ┃
  ┣ 📂 images
- ┃ ┣ 📷 customer_behaviour_dashboard.png
- ┃ ┣ 📷 customer_information_dashboard.png
- ┃ ┣ 📷 product_information_dashboard.png
- ┃ ┗ 📷 transactions_dashboard.png
+ ┃ ┣ 📷 Screenshot 2026-03-25 101421.png- customer_behaviour_dashboard
+ ┃ ┣ 📷 Screenshot 2026-03-25 101435.png- customer_information_dashboard
+ ┃ ┣ 📷 Screenshot 2026-03-25 101554.png- product_information_dashboard
+ ┃ ┗ 📷 Screenshot 2026-03-25 101615.png- transactions_dashboard
  ┃
  ┣ 📄 README.md
- ┗ 📄 LICENSE
 </pre>
 
 <hr>
 
 <h2>📸 Dashboard Preview</h2>
 
-<p><i>(Add your dashboard screenshots here after uploading to GitHub)</i></p>
+<p align="center">
+  <img src="Screenshot 2026-03-25 101421.png" width="400"/>
+  <img src="Screenshot 2026-03-25 101435.png" width="400"/>
+  <img src="Screenshot 2026-03-25 101554.png" width="400"/>
+  <img src="Screenshot 2026-03-25 101615.png" width="400"/>
+</p>
 
 <hr>
 
@@ -147,10 +151,6 @@ Built with a focus on <b>interactive and intuitive visualization</b>, this proje
 
 <hr>
 
-<h2>🤝 Contributing</h2>
-
-<p>Contributions are welcome! Feel free to fork the repository and submit a pull request.</p>
-
 <hr>
 
 <h2>📬 Contact</h2>
@@ -159,4 +159,4 @@ Built with a focus on <b>interactive and intuitive visualization</b>, this proje
 
 <hr>
 
-<p align="center">⭐ If you enjoyed this project, don’t forget to give it a star!</p>
+<p align="center">⭐ If this project added value, a star would be greatly appreciated!</p>
